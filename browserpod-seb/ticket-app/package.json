@@ -1,0 +1,7 @@
+{
+  "name": "aegis-tickets",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "dev": "node dev.cjs" },
+  "dependencies": { "is-number": "7.0.0" }
+}

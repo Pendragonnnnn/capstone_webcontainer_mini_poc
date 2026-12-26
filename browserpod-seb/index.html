@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>AEGIS · BrowserPod lab</title><link rel="stylesheet" href="/style.css">
+<body data-mode="MODE">
+<header>AEGIS &nbsp; / &nbsp; COMPATIBILITY LAB <a href="https://browserpod.io">Powered by BrowserPod</a></header>
+<h1>BrowserPod 5 × SEB</h1>
+<p id="info"></p>
+<section><strong id="phase">Loading diagnostics…</strong> <a href="/">New run</a></section>
+<h2>Exam verification &amp; runtime</h2>
+<label for="suite">Workload</label>
+<select id="suite">
+  <option value="baseline">Baseline diagnostics</option>
+  <option value="frontend" selected>Frontend · live ticket calculator</option>
+</select>
+<div id="baseline">
+<p>Default preview uses a local HTTP snapshot. To test a public Edge Portal, enter a disposable Edge key before starting.</p>
+<input id="edge" type="password" autocomplete="off" placeholder="Optional Edge key" aria-label="Edge key">
+</div>
+<p id="hint">Run the test to load the calculator here. The − and + buttons appear when the preview starts.</p>
+<button id="go" disabled>Run calculator test</button>
+<p id="progress" role="status" hidden></p>
+<iframe hidden title="Preview" sandbox="allow-scripts"></iframe>
+<div id="calculator"></div>
+<button hidden id="edit">Edit pricing.js</button>
+<span id="feedback" role="status"></span>
+<div id="tests"></div>
+<h2>Browser capabilities</h2><div id="caps"></div>
+<details><summary>Run report (JSON)</summary><textarea readonly aria-label="Report"></textarea></details>
+<script src="/app.js" defer></script></body></html>

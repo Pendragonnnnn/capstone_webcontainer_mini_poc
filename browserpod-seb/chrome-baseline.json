@@ -1,0 +1,157 @@
+{
+  "info": [
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "Win32",
+    "No SEB version",
+    "none"
+  ],
+  "network": "local snapshot",
+  "violations": [],
+  "results": {
+    "SEB verification": {
+      "status": "Supported",
+      "ms": 3,
+      "details": "Baseline"
+    },
+    "Initialize": {
+      "status": "Supported",
+      "ms": 2627,
+      "details": "local snapshot"
+    },
+    "Hello World": {
+      "status": "Supported",
+      "ms": 6318,
+      "details": "Hello World"
+    },
+    "Virtual files": {
+      "status": "Supported",
+      "ms": 43,
+      "details": ""
+    },
+    "Multiple files": {
+      "status": "Supported",
+      "ms": 417,
+      "details": "result=42"
+    },
+    "Dependency": {
+      "status": "Supported",
+      "ms": 22345,
+      "details": "\u001b[33mtrue\u001b[39m"
+    },
+    "HTTP server": {
+      "status": "Supported",
+      "ms": 988,
+      "details": "HTTP GET from guest succeeded"
+    },
+    "Interactive preview": {
+      "status": "Supported",
+      "ms": 449,
+      "details": "local snapshot · simulated click acknowledged, version 1"
+    },
+    "stdout + stderr": {
+      "status": "Supported",
+      "ms": 415,
+      "details": "OUT_42\nERR_42"
+    },
+    "File update": {
+      "status": "Supported",
+      "ms": 445,
+      "details": "local snapshot · simulated click acknowledged, version 2"
+    },
+    "Restart": {
+      "status": "Supported",
+      "ms": 1732,
+      "details": "Fresh keyless boot after navigation, including reload: 1761 ms"
+    },
+    "Dynamic SDK import": {
+      "status": "Supported",
+      "ms": 378,
+      "details": ""
+    },
+    "Secure context": {
+      "status": "Supported",
+      "ms": 0,
+      "details": ""
+    },
+    "Cross-origin isolation": {
+      "status": "Supported",
+      "ms": 0,
+      "details": ""
+    },
+    "WebAssembly": {
+      "status": "Supported",
+      "ms": 35,
+      "details": ""
+    },
+    "Wasm threads": {
+      "status": "Supported",
+      "ms": 1,
+      "details": ""
+    },
+    "Wasm SIMD": {
+      "status": "Supported",
+      "ms": 0,
+      "details": ""
+    },
+    "SharedArrayBuffer": {
+      "status": "Supported",
+      "ms": 0,
+      "details": ""
+    },
+    "Atomics": {
+      "status": "Supported",
+      "ms": 0,
+      "details": ""
+    },
+    "Atomics.waitAsync": {
+      "status": "Supported",
+      "ms": 0,
+      "details": ""
+    },
+    "Web Worker": {
+      "status": "Supported",
+      "ms": 8,
+      "details": ""
+    },
+    "Service Worker": {
+      "status": "Supported",
+      "ms": 10,
+      "details": ""
+    },
+    "IndexedDB": {
+      "status": "Supported",
+      "ms": 50,
+      "details": ""
+    },
+    "OPFS": {
+      "status": "Supported",
+      "ms": 23,
+      "details": ""
+    },
+    "localStorage": {
+      "status": "Supported",
+      "ms": 5,
+      "details": ""
+    },
+    "sessionStorage": {
+      "status": "Supported",
+      "ms": 0,
+      "details": ""
+    },
+    "WebSocket": {
+      "status": "Supported",
+      "ms": 0,
+      "details": "API present only. No echo endpoint."
+    },
+    "Sandboxed iframe": {
+      "status": "Supported",
+      "ms": 18,
+      "details": ""
+    },
+    "COOP / COEP": {
+      "status": "Supported",
+      "ms": 4,
+      "details": "same-origin / require-corp"
+    }
+  }
+}
